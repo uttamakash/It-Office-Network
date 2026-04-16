@@ -1,6 +1,6 @@
-# Small Office Network Project
+# IT Office Network Project
 
-Welcome to the Small Office Network project using Cisco Packet Tracer. This project simulates a small office network with four distinct networks: 
+Welcome to the IT Office Network project using Cisco Packet Tracer. This project simulates a IT office network with four distinct networks: 
 - Server Room 
 - Chairman Room 
 - IT Department
